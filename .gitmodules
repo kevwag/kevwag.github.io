@@ -29,3 +29,6 @@
 [submodule "repo/script.module.cached"]
 	path = repo/script.module.cached
 	url = https://github.com/i96751414/script.module.cached.git
+[submodule "repo/plugin.video.xstream"]
+	path = repo/plugin.video.xstream
+	url = https://github.com/xOpenStreamDev/plugin.video.xstream.git
