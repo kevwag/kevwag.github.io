@@ -17,3 +17,6 @@ A Repo containing my own addons plus all the other repos that I use to set up my
 - SlyGuy's Repo
 - TheCrew Repo
 - GitHub Add-ons Repo
+
+### Kodi Source Address:
+### https://kevwag.github.io/repo/
