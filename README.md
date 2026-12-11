@@ -1,5 +1,6 @@
 
-# Kevwag's Glorious Repo
+# Kevwag's Kodi Repo
+# For Kodi Matrix, Nexus, Omega and Piers
 
 A Repo containing my own addons plus all the other repos that I use to set up my Kodi install.
 
@@ -15,3 +16,4 @@ A Repo containing my own addons plus all the other repos that I use to set up my
 - Rector Stuff Repo
 - SlyGuy's Repo
 - TheCrew Repo
+- GitHub Add-ons Repo

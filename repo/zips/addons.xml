@@ -17,7 +17,7 @@
     <platform>all</platform>  
     <website>https://catch-up-tv-and-more.github.io/</website>
   </extension>
-</addon><addon id="kevwag.github.io" name="Kevwag's Kodi Addons" version="1.0.28" provider-name="kevwag">
+</addon><addon id="kevwag.github.io" name="Kevwag's Kodi Addons" version="1.0.30" provider-name="kevwag">
     <extension point="xbmc.addon.repository" name="Kevwag's Kodi Addons">
         <dir minversion="18.9.0">
             <info compressed="false">https://raw.githubusercontent.com/kevwag/kevwag.github.io/master/repo/zips/addons.xml</info>
@@ -302,6 +302,34 @@ v5.0.1
         <platform>all</platform>
         <summary>CocoScrapers Repository</summary>
         <description>Unofficial add-ons repository</description>
+    </extension>
+</addon><addon id="repository.github" name="GitHub Add-on repository" provider-name="i96751414" version="0.0.12">
+    <requires>
+        
+    </requires>
+    <extension point="xbmc.addon.repository">
+        <dir>
+            <info>http://127.0.0.1:61234/addons.xml</info>
+            <checksum>http://127.0.0.1:61234/addons.xml.md5</checksum>
+            <datadir>http://127.0.0.1:61234/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.python.script" library="default.py" />
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <license>See https://github.com/i96751414/repository.github/blob/master/LICENSE</license>
+        <source>https://github.com/i96751414/repository.github</source>
+        <summary lang="en">GitHub virtual Add-on repository</summary>
+        <description lang="en">Customizable repository which acts as a proxy for defined GitHub users' add-ons updates.</description>
+        <news>
+- Add xtreamcodes to repository
+- Handle repository port mismatches
+- Listen only 127.0.0.1 instead of all interfaces
+        </news>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
     </extension>
 </addon><addon id="repository.gujal" name="Gujal Addons Repository" version="2.0.3" provider-name="gujal">
 	<extension point="xbmc.addon.repository" name="Gujal Addons Repository">

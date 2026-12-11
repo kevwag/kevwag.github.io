@@ -20,3 +20,6 @@
 [submodule "repo/script.hideosd"]
 	path = repo/script.hideosd
 	url = https://github.com/kevwag/script.hideosd.git
+[submodule "repo/repository.github"]
+	path = repo/repository.github
+	url = https://github.com/i96751414/repository.github.git
