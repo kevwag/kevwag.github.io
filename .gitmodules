@@ -23,3 +23,6 @@
 [submodule "repo/repository.github"]
 	path = repo/repository.github
 	url = https://github.com/i96751414/repository.github.git
+[submodule "repo/plugin.video.xtreamcodes"]
+	path = repo/plugin.video.xtreamcodes
+	url = https://github.com/i96751414/plugin.video.xtreamcodes.git

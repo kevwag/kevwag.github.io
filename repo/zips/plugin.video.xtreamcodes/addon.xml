@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.xtreamcodes" name="Xtream Codes" provider-name="i96751414" version="0.0.1">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.routing" version="0.2.3"/>
+        <import addon="script.module.requests" version="2.22.0"/>
+        <import addon="script.module.cached" version="0.0.5"/>
+        <import addon="script.module.pycryptodome" version="3.4.1"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="navigation.py">
+        <provides>video</provides>
+    </extension>
+    <!--<extension point="xbmc.service" library="service.py"/>-->
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <license>See https://github.com/i96751414/plugin.video.xtreamcodes/blob/master/LICENSE</license>
+        <source>https://github.com/i96751414/plugin.video.xtreamcodes</source>
+        <language>en</language>
+        <summary lang="en">Xtream Codes - A Kodi addon for integration with Xtream Codes</summary>
+        <description lang="en">A custom Kodi addon designed to streamline access to IPTV content through Xtream Codes,
+            offering users an intuitive interface for live TV, VOD, and more.
+        </description>
+        <news>
+- Initial release
+        </news>
+        <assets>
+            <icon>icon.png</icon>
+            <banner>resources/images/xtreamcodes-banner-thin.png</banner>
+            <!--<screenshot>resources/screenshots/screenshot-1.jpg</screenshot>
+            <screenshot>resources/screenshots/screenshot-2.jpg</screenshot>
+            <screenshot>resources/screenshots/screenshot-3.jpg</screenshot>-->
+        </assets>
+        <reuselanguageinvoker>true</reuselanguageinvoker>
+    </extension>
+</addon>
