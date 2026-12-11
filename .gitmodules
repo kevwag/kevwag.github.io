@@ -26,3 +26,6 @@
 [submodule "repo/plugin.video.xtreamcodes"]
 	path = repo/plugin.video.xtreamcodes
 	url = https://github.com/i96751414/plugin.video.xtreamcodes.git
+[submodule "repo/script.module.cached"]
+	path = repo/script.module.cached
+	url = https://github.com/i96751414/script.module.cached.git

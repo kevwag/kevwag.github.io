@@ -17,7 +17,7 @@
     <platform>all</platform>  
     <website>https://catch-up-tv-and-more.github.io/</website>
   </extension>
-</addon><addon id="kevwag.github.io" name="Kevwag's Kodi Addons" version="1.0.31" provider-name="kevwag">
+</addon><addon id="kevwag.github.io" name="Kevwag's Kodi Addons" version="1.0.32" provider-name="kevwag">
     <extension point="xbmc.addon.repository" name="Kevwag's Kodi Addons">
         <dir minversion="18.9.0">
             <info compressed="false">https://raw.githubusercontent.com/kevwag/kevwag.github.io/master/repo/zips/addons.xml</info>
@@ -734,6 +734,30 @@ v1.0.0
 -Rebuilt for Kodi 20.x (Nexus)
 		</news>
 	</extension>
+</addon><addon id="script.module.cached" name="Cached" provider-name="i96751414" version="0.0.6">
+    <requires>
+        
+    </requires>
+    <extension point="xbmc.python.module" library="lib" />
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <license>See https://github.com/i96751414/script.module.cached/blob/master/LICENSE</license>
+        <source>https://github.com/i96751414/script.module.cached</source>
+        <language>en</language>
+        <summary lang="en">Cached - A simple cache implementation for Kodi</summary>
+        <description lang="en">Cached is a Kodi python module which provide some simple caching functions.</description>
+        <platform>all</platform>
+        <news>
+- Allow loading cache to use args and kwargs on loader
+- Automatically determine function name on decorated functions
+- Use addon version as default identifier
+- Update cache schema so expiry time is always handled by the database
+- Small code improvements
+        </news>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
 </addon><addon id="script.module.metahandler" name="metahandler" version="5.0.1" provider-name="Eldorado">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
