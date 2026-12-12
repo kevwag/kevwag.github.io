@@ -32,3 +32,6 @@
 [submodule "repo/plugin.video.xstream"]
 	path = repo/plugin.video.xstream
 	url = https://github.com/xOpenStreamDev/plugin.video.xstream.git
+[submodule "repo/repository.catchuptvandmore.kodi.beta"]
+	path = repo/repository.catchuptvandmore.kodi.beta
+	url = https://github.com/Catch-up-TV-and-More/repository.catchuptvandmore.git
