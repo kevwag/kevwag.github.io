@@ -44,3 +44,12 @@
 [submodule "repo/dimkroon.github.io"]
 	path = repo/dimkroon.github.io
 	url = https://github.com/dimkroon/dimkroon.github.io.git
+[submodule "repo/plugin.video.iplayerwwww"]
+	path = repo/plugin.video.iplayerwwww
+	url = https://github.com/dimkroon/plugin.video.iplayerwww.git
+[submodule "repo/resource.images.catchuptvandmore"]
+	path = repo/resource.images.catchuptvandmore
+	url = https://github.com/dimkroon/resource.images.catchuptvandmore.git
+[submodule "repo/plugin.video.catchuptvandmore"]
+	path = repo/plugin.video.catchuptvandmore
+	url = https://github.com/dimkroon/plugin.video.catchuptvandmore.git
