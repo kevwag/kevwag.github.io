@@ -35,3 +35,12 @@
 [submodule "repo/repository.catchuptvandmore.kodi.beta"]
 	path = repo/repository.catchuptvandmore.kodi.beta
 	url = https://github.com/Catch-up-TV-and-More/repository.catchuptvandmore.git
+[submodule "repo/plugin.video.viwx"]
+	path = repo/plugin.video.viwx
+	url = https://github.com/dimkroon/itvx-for-kodi.git
+[submodule "repo/script.module.codequick"]
+	path = repo/script.module.codequick
+	url = https://github.com/dimkroon/script.module.codequick.git
+[submodule "repo/dimkroon.github.io"]
+	path = repo/dimkroon.github.io
+	url = https://github.com/dimkroon/dimkroon.github.io.git

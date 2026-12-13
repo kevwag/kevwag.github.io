@@ -8,6 +8,7 @@ A Repo containing my own addons plus all the other repos that I use to set up my
 
 - Kevwag's Kodi Addons (This Repo)
 - Catch-up-TV-and-More (Dev/Beta Channel)
+- Dimitry Kroon's Repo (ITVX)
 - Gujal00 (ResolveURL)
 - Jurialmunkey's Repo
 - KodiNerds Repo
