@@ -53,3 +53,9 @@
 [submodule "repo/plugin.video.catchuptvandmore"]
 	path = repo/plugin.video.catchuptvandmore
 	url = https://github.com/dimkroon/plugin.video.catchuptvandmore.git
+[submodule "repo/plugin.audio.bbcsounds"]
+	path = repo/plugin.audio.bbcsounds
+	url = https://github.com/dimkroon/plugin.audio.bbcsounds.git
+[submodule "repo/plugin.video.retrospect"]
+	path = repo/plugin.video.retrospect
+	url = https://github.com/dimkroon/plugin.video.retrospect.git
