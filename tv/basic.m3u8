@@ -1,0 +1,101 @@
+#EXTM3U
+
+#EXTGRP:"01: BBC"
+#EXTGRP:"02: ITV"
+#EXTGRP:"03: All4"
+#EXTGRP:"04: Channel 5"
+#EXTGRP:"05: U"
+#EXTGRP:"06: Discovery"
+#EXTGRP:"07: NatGeo & History"
+#EXTGRP:"08: Sky"
+#EXTGRP:"09: News"
+#EXTGRP:"10: Comedy"
+#EXTGRP:"11: Cartoons"
+#EXTGRP:"12: Formula 1"
+#EXTGRP:"13: Factual"
+#EXTGRP:"14: Movies"
+#EXTGRP:"15: Entertainment"
+#EXTGRP:"16: Crime"
+#EXTGRP:"17: USA"
+#EXTGRP:"18: Music"
+#EXTGRP:"19: Sport UHD/4K"
+#EXTGRP:"20: Sport HD/SD"
+#EXTGRP:
+
+#EXTINF:-1 catchup="default" tvg-chno="9" tvg-id="BBC News Channel" tvg-name="BBC News" tvg-logo="https://kevwag.github.io/tv/logos/BBC_News_HD.png" group-title="01: BBC;09: News", BBC News
+plugin://plugin.video.iplayerwww/?url=bbc_news24&mode=203&name=BBC+News+Channel
+
+#EXTINF:-1 catchup="default" tvg-chno="186" tvg-id="5.exploring.britain.uk" tvg-logo="https://kevwag.github.io/tv/logos/5ExploringBritain.png" tvg-name="5 Exploring Britain" group-title="04: Channel 5" , 5 Exploring Britain
+plugin://slyguy.pluto.tv.provider/?_=play&id=5ddf901280e3550009139c86&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="194" tvg-id="5.trucking.hell.uk" tvg-logo="https://kevwag.github.io/tv/logos/5TruckingHell.png" tvg-name="5 Trucking Hell" group-title="04: Channel 5", 5 Trucking Hell
+plugin://slyguy.pluto.tv.provider/?_=play&id=656df2849d5ac400083be647&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="198" tvg-id="5.cops.uk" tvg-logo="https://kevwag.github.io/tv/logos/5Cops.png" tvg-name="5 Cops" group-title="04: Channel 5", 5 Cops
+plugin://slyguy.pluto.tv.provider/?_=play&id=5d2c571faeb3e2738ae27933&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="206" tvg-id="5.emergency.rescue.uk" tvg-logo="https://kevwag.github.io/tv/logos/5EmergencyRescue.png" tvg-name="5 Emergency Rescue" group-title="04: Channel 5", 5 Emergency Rescue
+plugin://slyguy.pluto.tv.provider/?_=play&id=63c1384e829c850007922ca4&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="256" tvg-id="u&the.past.uk" tvg-logo="https://kevwag.github.io/tv/logos/UPast.png" tvg-name="U&The Past" group-title="05: U", U&The Past
+plugin://slyguy.samsung.tv.plus/?_=play&id=GBBD3100004OI&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="272" tvg-id="u&laughs.uk" tvg-logo="https://kevwag.github.io/tv/logos/ULaughs.png" tvg-name="U&Laughs" group-title="05: U", U&Laughs
+plugin://slyguy.samsung.tv.plus/?_=play&id=GBBD3100003J5&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="288" tvg-id="u&transport.uk" tvg-logo="https://kevwag.github.io/tv/logos/UTransport.png" tvg-name="U&Transport" group-title="05: U", U&Transport
+plugin://slyguy.samsung.tv.plus/?_=play&id=GBBD3100001A8&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="292" tvg-id="u&real.heroes.uk" tvg-logo="https://kevwag.github.io/tv/logos/URealHeroes.png" tvg-name="U&Real Heroes" group-title="05: U", U&Real Heroes
+plugin://slyguy.samsung.tv.plus/?_=play&id=GBBD3100002NU&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="384" tvg-id="discovery.turbo.plutotv.uk" tvg-logo="https://kevwag.github.io/tv/logos/DiscoveryTurbo.png" tvg-name="Disc Turbo PlutoTV" group-title="06: Discovery", Disc Turbo PlutoTV
+plugin://slyguy.pluto.tv.provider/?_=play&id=6400f731d200410008f9b339&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="770" tvg-id="south.park.ca" tvg-logo="https://kevwag.github.io/tv/logos/SouthPark.png" tvg-name="South Park" group-title="11: Cartoons" , South Park
+plugin://slyguy.pluto.tv.provider/?_=play&id=62bdb1c5e25122000798ac79&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="772" tvg-id="south.park.cartman.ca" tvg-logo="https://kevwag.github.io/tv/logos/SouthParkCartman.png" tvg-name="South Park: Cartman Collection" group-title="11: Cartoons" , South Park: Cartman Collection
+plugin://slyguy.pluto.tv.provider/?_=play&id=65df4934f7f0af0008c32545&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="774" tvg-id="south.park.kenny.ca" tvg-logo="https://kevwag.github.io/tv/logos/SouthParkKenny.png" tvg-name="South Park: Kenny Collection" group-title="11: Cartoons" , South Park: Kenny Collection
+plugin://slyguy.pluto.tv.provider/?_=play&id=65df47f428730900089f83ac&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="776" tvg-id="south.park.kyle.ca" tvg-logo="https://kevwag.github.io/tv/logos/SouthParkKyle.png" tvg-name="South Park: Kyle Collection" group-title="11: Cartoons" , South Park: Kyle Collection
+plugin://slyguy.pluto.tv.provider/?_=play&id=65df49b30d45610008172c5b&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="778" tvg-id="south.park.stan.ca" tvg-logo="https://kevwag.github.io/tv/logos/SouthParkStan.png" tvg-name="South Park: Stan Collection"group-title="11: Cartoons" , South Park: Stan Collection
+plugin://slyguy.pluto.tv.provider/?_=play&id=65df48ba28730900089f8480&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="780" tvg-id="south.park.canada.ca" tvg-logo="https://kevwag.github.io/tv/logos/SouthParkCanada.png" tvg-name="South Park: Welcome to Canada!" group-title="11: Cartoons" , South Park: Welcome to Canada!
+plugin://slyguy.pluto.tv.provider/?_=play&id=663115d923e24f000843b49c&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="784" tvg-id="cctral.plutotv.usa" tvg-logo="https://kevwag.github.io/tv/logos/CCPluto.png" tvg-name="CCtral Pluto TV" group-title="10: Comedy" , CCtral Pluto TV
+plugin://slyguy.pluto.tv.provider/?_=play&id=64f8a408bd341e000818fcda&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="786" tvg-id="cctral.animation.usa" tvg-logo="https://kevwag.github.io/tv/logos/CCAnimation.png" tvg-name="CCtral Animation" group-title="11: Cartoons" , CCtral Animation
+plugin://slyguy.pluto.tv.provider/?_=play&id=64f8a949f5b5e4000862467c&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="788" tvg-id="CA400003FQ" tvg-logo="https://kevwag.github.io/tv/logos/AnimPlus.png" tvg-name="Animation+" group-title="11: Cartoons" , Animation+
+plugin://slyguy.samsung.tv.plus/?_=play&id=CA400003FQ&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="794" tvg-id="dry.bar.comedy.ca" tvg-logo="https://kevwag.github.io/tv/logos/DryBar.png" tvg-name="Dry Bar Comedy" group-title="10: Comedy" , Dry Bar Comedy
+plugin://slyguy.samsung.tv.plus/?_=play&id=CAAJ3400013EH&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="796" tvg-id="gotham.comedy.live.ca" tvg-logo="https://kevwag.github.io/tv/logos/GothamComedyLive.png" tvg-name="Gotham Comedy Live" group-title="10: Comedy" , Gotham Comedy Live
+plugin://slyguy.samsung.tv.plus/?_=play&id=CA4700013NG&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="970" tvg-id="history.hit.uk" tvg-logo="https://kevwag.github.io/tv/logos/HistoryHit.png" tvg-name="History Hit" group-title="07: NatGeo & History;13: Factual", History Hit
+plugin://slyguy.samsung.tv.plus/?_=play&id=GBBA2200005ZA&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="974" tvg-id="get.factual.uk" tvg-logo="https://kevwag.github.io/tv/logos/GetFactual.png" tvg-name="Get.Factual" group-title="13: Factual", Get.Factual
+plugin://slyguy.samsung.tv.plus/?_=play&id=GB2700001R6&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="982" tvg-id="modern.marvels.usa" tvg-logo="https://kevwag.github.io/tv/logos/ModernMarvels.png" tvg-name="Modern Marvels by HISTORY" group-title="07: NatGeo & History;13: Factual", Modern Marvels by HISTORY
+plugin://slyguy.pluto.tv.provider/?_=play&id=65775d29dfed030008cb3db2&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="1005" tvg-id="cnn.originals.usa" tvg-logo="https://kevwag.github.io/tv/logos/CNNOriginals.png" tvg-name="CNN Originals" group-title="09: News" , CNN Originals
+plugin://slyguy.pluto.tv.provider/?_=play&id=66e0b4536ad04d0008fff4b2&_is_live=1&_noresume=.pvr
+
+#EXTINF:-1 catchup="default" tvg-chno="1025" tvg-id="60.minutes.usa" tvg-logo="https://kevwag.github.io/tv/logos/60Minutes.png" tvg-name="60 Minutes" group-title="09: News" , 60 Minutes
+plugin://slyguy.pluto.tv.provider/?_=play&id=66b646f9cd0d3100086af83c&_is_live=1&_noresume=.pvr
