@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="Build-TvGuide.ps1" date="20261216052540">
+<tv generator-info-name="Build-TvGuide.ps1" date="20261216053014">
   <channel id="5.cops.uk">
     <display-name>5 Cops</display-name>
     <icon src="https://images.pluto.tv/channels/5d2c571faeb3e2738ae27933/colorLogoPNG.png" />
