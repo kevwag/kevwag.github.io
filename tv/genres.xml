@@ -2,14 +2,15 @@
 <genres>
   <name>Genre colours for Kodi (pvr.iptvsimple)</name>
   <genre genreId="0x10">Movie / Drama</genre>
-  <genre genreId="0x20">News / Current Affairs</genre>
-  <genre genreId="0x30">Show / Game Show</genre>
+  <genre genreId="0x20">News / Current affairs</genre>
+  <genre genreId="0x23">Documentary</genre>
+  <genre genreId="0x30">Show / Game show</genre>
   <genre genreId="0x40">Sports</genre>
-  <genre genreId="0x50">Children's / Youth Programmes</genre>
+  <genre genreId="0x50">Childrens / Youth</genre>
   <genre genreId="0x60">Music / Ballet / Dance</genre>
   <genre genreId="0x70">Arts / Culture</genre>
   <genre genreId="0x80">Social / Political / Economics</genre>
   <genre genreId="0x90">Education / Science / Factual</genre>
   <genre genreId="0xA0">Leisure / Hobbies</genre>
-  <genre genreId="0xB0">Special Characteristics</genre>
+  <genre genreId="0xA6">Advertisement / Shopping</genre>
 </genres>
