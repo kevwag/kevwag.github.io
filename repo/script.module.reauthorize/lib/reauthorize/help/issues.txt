@@ -1,0 +1,36 @@
+
+Getting Help
+============
+
+If something is not working, here are a few things to check first:
+
+- Make sure you completed authorization (the service row shows your username).
+- If a sync failed, try the manual Re-Sync button for that service.
+- If credentials were lost after a reinstall, try Settings > Backup & Device > Restore from Vault.
+
+Need more help?
+---------------
+
+Come find us on Telegram - the link is in the addon's forum/info page.
+
+IMPORTANT: Do NOT post about ReAuthorize issues on the official Kodi forums.
+ReAuthorize is a third-party addon and is outside the scope of Kodi's official
+support. Posting there about it may get you warned or removed.
+
+Bring your question to Telegram instead - describe what happened and
+what you expected, and someone will help you out.
+
+Send your log
+-------------
+
+The quickest way to get help is to send your log: About > Send My Log for Help.
+
+1. Turn on Settings > System > Logging > Enable debug logging.
+2. Do whatever went wrong again.
+3. Press "Send My Log for Help". Press "Show me" first if you want to read it.
+4. You get a reference number. Quote it when you ask for help on Telegram.
+
+Before anything leaves your device, ReAuthorize removes passwords, keys,
+sign-in tokens and email addresses, and keeps only the lines about
+ReAuthorize and the add-ons it signs in to. Nothing is sent until you press Send.
+Afterwards you can turn debug logging off again.
