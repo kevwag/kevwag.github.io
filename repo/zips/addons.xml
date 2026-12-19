@@ -17,7 +17,7 @@
     <platform>all</platform>  
     <website>https://catch-up-tv-and-more.github.io/</website>
   </extension>
-</addon><addon id="kevwag.github.io" name="Kevwag's Kodi Addons" version="1.0.42" provider-name="kevwag">
+</addon><addon id="kevwag.github.io" name="Kevwag's Kodi Addons" version="1.0.43" provider-name="kevwag">
     <extension point="xbmc.addon.repository" name="Kevwag's Kodi Addons">
         <dir minversion="18.9.0">
             <info compressed="false">https://raw.githubusercontent.com/kevwag/kevwag.github.io/master/repo/zips/addons.xml</info>
@@ -161,7 +161,7 @@ Visit WebSite - http://mpdb.tv/#home which host the french forum used by users o
       <screenshot>resources/screenshots/screenshot-05.jpg</screenshot>
     </assets>
   </extension>
-</addon><addon id="plugin.video.iplayerwww" name="iPlayer WWW" version="4.2.0-alpha14" provider-name="CaptainT, Cas, ihurst, primaeval, ">
+</addon><addon id="plugin.video.iplayerwww" name="iPlayer WWW" version="4.2.0-alpha15" provider-name="CaptainT, Cas, ihurst, primaeval, ">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.7.0" />

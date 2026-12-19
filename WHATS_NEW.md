@@ -4,6 +4,10 @@
 
 ### Recent Changes
 
+### x1.0.43
+
+- iplayerwww now uses online watched status markers
+
 ### v1.0.42
 
 - Added dimkroon's much-upgraded version of iplayerwww but with fix for error when trying to play live channels with subtitles enabled in settings.
