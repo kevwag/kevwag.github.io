@@ -161,7 +161,7 @@ Visit WebSite - http://mpdb.tv/#home which host the french forum used by users o
       <screenshot>resources/screenshots/screenshot-05.jpg</screenshot>
     </assets>
   </extension>
-</addon><addon id="plugin.video.iplayerwww" name="iPlayer WWW" version="4.2.0-alpha13" provider-name="CaptainT, Cas, ihurst, primaeval, ">
+</addon><addon id="plugin.video.iplayerwww" name="iPlayer WWW" version="4.2.0-alpha14" provider-name="CaptainT, Cas, ihurst, primaeval, ">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.7.0" />

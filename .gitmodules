@@ -59,3 +59,7 @@
 [submodule "repo/plugin.video.retrospect"]
 	path = repo/plugin.video.retrospect
 	url = https://github.com/dimkroon/plugin.video.retrospect.git
+[submodule "repo/plugin.video.iplayerwww"]
+	path = repo/plugin.video.iplayerwww
+	url = https://github.com/kevwag/plugin.video.iplayerwww.git
+	branch = Kevwag
